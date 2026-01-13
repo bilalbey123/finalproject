@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>LoL Arena</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="page-overlay">
+
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html">
+            <img src="images/main.png" alt="LoL Icon" class="lol-icon">
+            LOL Arena
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <main id="main">
+        <section class="search-section">
+            <div class="search-row">
+                <input type="text" placeholder="Search Character..." class="search-input">
+                <select class="filter-select" id="roleFilter">
+                    <option value="">All Roles</option>
+                    <option value="Fighter">Fighter</option>    
+                    <option value="Mage">Mage</option>    
+                    <option value="Tank">Tank</option>          
+                    <option value="Support">Support</option>     
+                    <option value="Marksman">Marksman</option>    
+                    <option value="Assassin">Assassin</option>
+                </select>
+
+                <select class="filter-select" id="difficultyFilter">
+                    <option value="">All Difficulties</option>     
+                    <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                </select>
+            </div>
+        </section>
+      
+        <section class="champions">    
+            <div id="championGrid" class="champion-grid"></div>
+        </section>
+    </main>
+
+</div>
+<script src="champions-data.js"></script>
+<script src="champions.js"></script>
+
+</body>
+</html>
